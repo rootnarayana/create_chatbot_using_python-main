@@ -1,0 +1,1124 @@
+{
+    "intents": [
+        {
+            "tag": "capital_of_india",
+            "patterns": [
+                "What is the capital of India?",
+                "What's the capital of India?",
+                "Tell me what is the capital of india?",
+                "Do you know what is the capital of india?",
+                "Can you explain what is the capital of india?",
+                "I want to know what is the capital of india?",
+                "Explain what is the capital of india?"
+            ],
+            "responses": [
+                "The capital of India is New Delhi."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "states_in_india",
+            "patterns": [
+                "How many states are there in India?",
+                "How many states are there in India?",
+                "Tell me how many states are there in india?",
+                "Do you know how many states are there in india?",
+                "Can you explain how many states are there in india?",
+                "I want to know how many states are there in india?",
+                "Explain how many states are there in india?"
+            ],
+            "responses": [
+                "India has 28 states and 8 Union Territories."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_animal",
+            "patterns": [
+                "What is the national animal of India?",
+                "What's the national animal of India?",
+                "Tell me what is the national animal of india?",
+                "Do you know what is the national animal of india?",
+                "Can you explain what is the national animal of india?",
+                "I want to know what is the national animal of india?",
+                "Explain what is the national animal of india?"
+            ],
+            "responses": [
+                "The national animal of India is the Bengal Tiger."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_bird",
+            "patterns": [
+                "What is the national bird of India?",
+                "What's the national bird of India?",
+                "Tell me what is the national bird of india?",
+                "Do you know what is the national bird of india?",
+                "Can you explain what is the national bird of india?",
+                "I want to know what is the national bird of india?",
+                "Explain what is the national bird of india?"
+            ],
+            "responses": [
+                "The national bird of India is the Indian Peacock."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "prime_minister",
+            "patterns": [
+                "Who is the Prime Minister of India?",
+                "Who is the Prime Minister of India?",
+                "Tell me who is the prime minister of india?",
+                "Do you know who is the prime minister of india?",
+                "Can you explain who is the prime minister of india?",
+                "I want to know who is the prime minister of india?",
+                "Explain who is the prime minister of india?"
+            ],
+            "responses": [
+                "The current Prime Minister of India is Narendra Modi."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "president",
+            "patterns": [
+                "Who is the President of India?",
+                "Who is the President of India?",
+                "Tell me who is the president of india?",
+                "Do you know who is the president of india?",
+                "Can you explain who is the president of india?",
+                "I want to know who is the president of india?",
+                "Explain who is the president of india?"
+            ],
+            "responses": [
+                "The current President of India is Droupadi Murmu."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "currency",
+            "patterns": [
+                "What is the currency of India?",
+                "What's the currency of India?",
+                "Tell me what is the currency of india?",
+                "Do you know what is the currency of india?",
+                "Can you explain what is the currency of india?",
+                "I want to know what is the currency of india?",
+                "Explain what is the currency of india?"
+            ],
+            "responses": [
+                "The currency of India is the Indian Rupee (INR)."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "population",
+            "patterns": [
+                "What is the population of India?",
+                "What's the population of India?",
+                "Tell me what is the population of india?",
+                "Do you know what is the population of india?",
+                "Can you explain what is the population of india?",
+                "I want to know what is the population of india?",
+                "Explain what is the population of india?"
+            ],
+            "responses": [
+                "India has a population of over 1.4 billion people."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_flower",
+            "patterns": [
+                "What is the national flower of India?",
+                "What's the national flower of India?",
+                "Tell me what is the national flower of india?",
+                "Do you know what is the national flower of india?",
+                "Can you explain what is the national flower of india?",
+                "I want to know what is the national flower of india?",
+                "Explain what is the national flower of india?"
+            ],
+            "responses": [
+                "The national flower of India is the Lotus."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_sport",
+            "patterns": [
+                "What is the national sport of India?",
+                "What's the national sport of India?",
+                "Tell me what is the national sport of india?",
+                "Do you know what is the national sport of india?",
+                "Can you explain what is the national sport of india?",
+                "I want to know what is the national sport of india?",
+                "Explain what is the national sport of india?"
+            ],
+            "responses": [
+                "The national sport of India is Hockey."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_song",
+            "patterns": [
+                "What is the national song of India?",
+                "What's the national song of India?",
+                "Tell me what is the national song of india?",
+                "Do you know what is the national song of india?",
+                "Can you explain what is the national song of india?",
+                "I want to know what is the national song of india?",
+                "Explain what is the national song of india?"
+            ],
+            "responses": [
+                "The national song of India is 'Vande Mataram'."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_anthem",
+            "patterns": [
+                "What is the national anthem of India?",
+                "What's the national anthem of India?",
+                "Tell me what is the national anthem of india?",
+                "Do you know what is the national anthem of india?",
+                "Can you explain what is the national anthem of india?",
+                "I want to know what is the national anthem of india?",
+                "Explain what is the national anthem of india?"
+            ],
+            "responses": [
+                "The national anthem of India is 'Jana Gana Mana'."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "language",
+            "patterns": [
+                "What is the official language of India?",
+                "What's the official language of India?",
+                "Tell me what is the official language of india?",
+                "Do you know what is the official language of india?",
+                "Can you explain what is the official language of india?",
+                "I want to know what is the official language of india?",
+                "Explain what is the official language of india?"
+            ],
+            "responses": [
+                "The official language of India is Hindi."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "flag",
+            "patterns": [
+                "Describe the national flag of India.",
+                "Describe the national flag of India.",
+                "Tell me describe the national flag of india.",
+                "Do you know describe the national flag of india.",
+                "Can you explain describe the national flag of india.",
+                "I want to know describe the national flag of india.",
+                "Explain describe the national flag of india."
+            ],
+            "responses": [
+                "The Indian national flag is tricolour: saffron, white and green, with Ashoka Chakra."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "constitution_day",
+            "patterns": [
+                "When is Constitution Day celebrated in India?",
+                "When is Constitution Day celebrated in India?",
+                "Tell me when is constitution day celebrated in india?",
+                "Do you know when is constitution day celebrated in india?",
+                "Can you explain when is constitution day celebrated in india?",
+                "I want to know when is constitution day celebrated in india?",
+                "Explain when is constitution day celebrated in india?"
+            ],
+            "responses": [
+                "Constitution Day is celebrated on 26th November."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "independence_day",
+            "patterns": [
+                "When is India's Independence Day?",
+                "When is India's Independence Day?",
+                "Tell me when is india's independence day?",
+                "Do you know when is india's independence day?",
+                "Can you explain when is india's independence day?",
+                "I want to know when is india's independence day?",
+                "Explain when is india's independence day?"
+            ],
+            "responses": [
+                "India's Independence Day is celebrated on 15th August."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "republic_day",
+            "patterns": [
+                "When is Republic Day celebrated in India?",
+                "When is Republic Day celebrated in India?",
+                "Tell me when is republic day celebrated in india?",
+                "Do you know when is republic day celebrated in india?",
+                "Can you explain when is republic day celebrated in india?",
+                "I want to know when is republic day celebrated in india?",
+                "Explain when is republic day celebrated in india?"
+            ],
+            "responses": [
+                "Republic Day is celebrated on 26th January."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "first_pm",
+            "patterns": [
+                "Who was the first Prime Minister of India?",
+                "Who was the first Prime Minister of India?",
+                "Tell me who was the first prime minister of india?",
+                "Do you know who was the first prime minister of india?",
+                "Can you explain who was the first prime minister of india?",
+                "I want to know who was the first prime minister of india?",
+                "Explain who was the first prime minister of india?"
+            ],
+            "responses": [
+                "The first Prime Minister of India was Jawaharlal Nehru."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "first_president",
+            "patterns": [
+                "Who was the first President of India?",
+                "Who was the first President of India?",
+                "Tell me who was the first president of india?",
+                "Do you know who was the first president of india?",
+                "Can you explain who was the first president of india?",
+                "I want to know who was the first president of india?",
+                "Explain who was the first president of india?"
+            ],
+            "responses": [
+                "The first President of India was Dr. Rajendra Prasad."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "parliament",
+            "patterns": [
+                "How does the Indian Parliament function?",
+                "How does the Indian Parliament function?",
+                "Tell me how does the indian parliament function?",
+                "Do you know how does the indian parliament function?",
+                "Can you explain how does the indian parliament function?",
+                "I want to know how does the indian parliament function?",
+                "Explain how does the indian parliament function?"
+            ],
+            "responses": [
+                "The Indian Parliament passes laws, budgets, and includes the Lok Sabha and Rajya Sabha."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "first_woman_pm",
+            "patterns": [
+                "Who was the first woman Prime Minister of India?",
+                "Who was the first woman Prime Minister of India?",
+                "Who was the first woman Prime Minister of India?",
+                "Tell me who was the first woman prime minister of india?",
+                "Do you know who was the first woman prime minister of india?",
+                "Can you explain who was the first woman prime minister of india?",
+                "I want to know who was the first woman prime minister of india?",
+                "Explain who was the first woman prime minister of india?"
+            ],
+            "responses": [
+                "Indira Gandhi was the first woman Prime Minister of India."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_song",
+            "patterns": [
+                "What is the national song of India?",
+                "What's the national song of India?",
+                "What is the national song of India?",
+                "Tell me what is the national song of india?",
+                "Do you know what is the national song of india?",
+                "Can you explain what is the national song of india?",
+                "I want to know what is the national song of india?",
+                "Explain what is the national song of india?"
+            ],
+            "responses": [
+                "The national song of India is 'Vande Mataram'."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "independence_day",
+            "patterns": [
+                "When is India's Independence Day?",
+                "When is India's Independence Day?",
+                "When is India's Independence Day?",
+                "Tell me when is india's independence day?",
+                "Do you know when is india's independence day?",
+                "Can you explain when is india's independence day?",
+                "I want to know when is india's independence day?",
+                "Explain when is india's independence day?"
+            ],
+            "responses": [
+                "India's Independence Day is celebrated on 15th August."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "famous_dance",
+            "patterns": [
+                "What is the famous classical dance of Kerala?",
+                "What's the famous classical dance of Kerala?",
+                "What is the famous classical dance of Kerala?",
+                "Tell me what is the famous classical dance of kerala?",
+                "Do you know what is the famous classical dance of kerala?",
+                "Can you explain what is the famous classical dance of kerala?",
+                "I want to know what is the famous classical dance of kerala?",
+                "Explain what is the famous classical dance of kerala?"
+            ],
+            "responses": [
+                "Kathakali is the famous classical dance of Kerala."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "president",
+            "patterns": [
+                "Who is the President of India?",
+                "Who is the President of India?",
+                "Who's the President of India?",
+                "Tell me who is the president of india?",
+                "Do you know who is the president of india?",
+                "Can you explain who is the president of india?",
+                "I want to know who is the president of india?",
+                "Explain who is the president of india?"
+            ],
+            "responses": [
+                "The current President of India is Droupadi Murmu."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "mars_mission",
+            "patterns": [
+                "What is the name of India's Mars mission?",
+                "What's the name of India's Mars mission?",
+                "What is the name of India's Mars mission?",
+                "Tell me what is the name of india's mars mission?",
+                "Do you know what is the name of india's mars mission?",
+                "Can you explain what is the name of india's mars mission?",
+                "I want to know what is the name of india's mars mission?",
+                "Explain what is the name of india's mars mission?"
+            ],
+            "responses": [
+                "India's Mars mission is called Mangalyaan."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "first_woman_president",
+            "patterns": [
+                "Who was the first woman President of India?",
+                "Who was the first woman President of India?",
+                "Who was the first woman President of India?",
+                "Tell me who was the first woman president of india?",
+                "Do you know who was the first woman president of india?",
+                "Can you explain who was the first woman president of india?",
+                "I want to know who was the first woman president of india?",
+                "Explain who was the first woman president of india?"
+            ],
+            "responses": [
+                "Pratibha Patil was the first woman President of India."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_bird",
+            "patterns": [
+                "What is the national bird of India?",
+                "What's the national bird of India?",
+                "What is the national bird of India?",
+                "Tell me what is the national bird of india?",
+                "Do you know what is the national bird of india?",
+                "Can you explain what is the national bird of india?",
+                "I want to know what is the national bird of india?",
+                "Explain what is the national bird of india?"
+            ],
+            "responses": [
+                "The national bird of India is the Indian Peacock."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "capital_of_india",
+            "patterns": [
+                "What is the capital of India?",
+                "What's the capital of India?",
+                "What is the capital of India?",
+                "Tell me what is the capital of india?",
+                "Do you know what is the capital of india?",
+                "Can you explain what is the capital of india?",
+                "I want to know what is the capital of india?",
+                "Explain what is the capital of india?"
+            ],
+            "responses": [
+                "The capital of India is New Delhi."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "rajya_sabha_members",
+            "patterns": [
+                "How many members are there in Rajya Sabha?",
+                "How many members are there in Rajya Sabha?",
+                "How many members are there in Rajya Sabha?",
+                "Tell me how many members are there in rajya sabha?",
+                "Do you know how many members are there in rajya sabha?",
+                "Can you explain how many members are there in rajya sabha?",
+                "I want to know how many members are there in rajya sabha?",
+                "Explain how many members are there in rajya sabha?"
+            ],
+            "responses": [
+                "There are 245 members in the Rajya Sabha."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "solar_mission",
+            "patterns": [
+                "What is India's solar mission called?",
+                "What's India's solar mission called?",
+                "What is India's solar mission called?",
+                "Tell me what is india's solar mission called?",
+                "Do you know what is india's solar mission called?",
+                "Can you explain what is india's solar mission called?",
+                "I want to know what is india's solar mission called?",
+                "Explain what is india's solar mission called?"
+            ],
+            "responses": [
+                "India's solar mission is called Aditya-L1."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "states_in_india",
+            "patterns": [
+                "How many states are there in India?",
+                "How many states are there in India?",
+                "How many states are there in India?",
+                "Tell me how many states are there in india?",
+                "Do you know how many states are there in india?",
+                "Can you explain how many states are there in india?",
+                "I want to know how many states are there in india?",
+                "Explain how many states are there in india?"
+            ],
+            "responses": [
+                "India has 28 states and 8 Union Territories."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "currency",
+            "patterns": [
+                "What is the currency of India?",
+                "What's the currency of India?",
+                "What is the currency of India?",
+                "Tell me what is the currency of india?",
+                "Do you know what is the currency of india?",
+                "Can you explain what is the currency of india?",
+                "I want to know what is the currency of india?",
+                "Explain what is the currency of india?"
+            ],
+            "responses": [
+                "The currency of India is the Indian Rupee (INR)."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_flower",
+            "patterns": [
+                "What is the national flower of India?",
+                "What's the national flower of India?",
+                "What is the national flower of India?",
+                "Tell me what is the national flower of india?",
+                "Do you know what is the national flower of india?",
+                "Can you explain what is the national flower of india?",
+                "I want to know what is the national flower of india?",
+                "Explain what is the national flower of india?"
+            ],
+            "responses": [
+                "The national flower of India is the Lotus."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_animal",
+            "patterns": [
+                "What is the national animal of India?",
+                "What's the national animal of India?",
+                "What is the national animal of India?",
+                "Tell me what is the national animal of india?",
+                "Do you know what is the national animal of india?",
+                "Can you explain what is the national animal of india?",
+                "I want to know what is the national animal of india?",
+                "Explain what is the national animal of india?"
+            ],
+            "responses": [
+                "The national animal of India is the Bengal Tiger."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "parliament",
+            "patterns": [
+                "How does the Indian Parliament function?",
+                "How does the Indian Parliament function?",
+                "How does the Indian Parliament function?",
+                "Tell me how does the indian parliament function?",
+                "Do you know how does the indian parliament function?",
+                "Can you explain how does the indian parliament function?",
+                "I want to know how does the indian parliament function?",
+                "Explain how does the indian parliament function?"
+            ],
+            "responses": [
+                "The Indian Parliament passes laws, budgets, and includes the Lok Sabha and Rajya Sabha."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "flag",
+            "patterns": [
+                "Describe the national flag of India.",
+                "Describe the national flag of India.",
+                "Describe the national flag of India.",
+                "Tell me describe the national flag of india.",
+                "Do you know describe the national flag of india.",
+                "Can you explain describe the national flag of india.",
+                "I want to know describe the national flag of india.",
+                "Explain describe the national flag of india."
+            ],
+            "responses": [
+                "The Indian national flag is tricolour: saffron, white and green, with Ashoka Chakra."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_heritage",
+            "patterns": [
+                "Name a famous UNESCO World Heritage site in India.",
+                "Name a famous UNESCO World Heritage site in India.",
+                "Name a famous UNESCO World Heritage site in India.",
+                "Tell me name a famous unesco world heritage site in india.",
+                "Do you know name a famous unesco world heritage site in india.",
+                "Can you explain name a famous unesco world heritage site in india.",
+                "I want to know name a famous unesco world heritage site in india.",
+                "Explain name a famous unesco world heritage site in india."
+            ],
+            "responses": [
+                "The Qutub Minar is a UNESCO World Heritage site in India."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "largest_city",
+            "patterns": [
+                "What is the largest city in India?",
+                "What's the largest city in India?",
+                "What is the largest city in India?",
+                "Tell me what is the largest city in india?",
+                "Do you know what is the largest city in india?",
+                "Can you explain what is the largest city in india?",
+                "I want to know what is the largest city in india?",
+                "Explain what is the largest city in india?"
+            ],
+            "responses": [
+                "Mumbai is the largest city in India."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_days",
+            "patterns": [
+                "How many national holidays are there in India?",
+                "How many national holidays are there in India?",
+                "How many national holidays are there in India?",
+                "Tell me how many national holidays are there in india?",
+                "Do you know how many national holidays are there in india?",
+                "Can you explain how many national holidays are there in india?",
+                "I want to know how many national holidays are there in india?",
+                "Explain how many national holidays are there in india?"
+            ],
+            "responses": [
+                "India has three national holidays: Republic Day, Independence Day, and Gandhi Jayanti."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "longest_river",
+            "patterns": [
+                "What is the longest river in India?",
+                "What's the longest river in India?",
+                "What is the longest river in India?",
+                "Tell me what is the longest river in india?",
+                "Do you know what is the longest river in india?",
+                "Can you explain what is the longest river in india?",
+                "I want to know what is the longest river in india?",
+                "Explain what is the longest river in india?"
+            ],
+            "responses": [
+                "The longest river in India is the Ganges."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "lok_sabha_members",
+            "patterns": [
+                "How many members are there in Lok Sabha?",
+                "How many members are there in Lok Sabha?",
+                "How many members are there in Lok Sabha?",
+                "Tell me how many members are there in lok sabha?",
+                "Do you know how many members are there in lok sabha?",
+                "Can you explain how many members are there in lok sabha?",
+                "I want to know how many members are there in lok sabha?",
+                "Explain how many members are there in lok sabha?"
+            ],
+            "responses": [
+                "There are 545 members in the Lok Sabha."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "taj_mahal",
+            "patterns": [
+                "Where is the Taj Mahal located?",
+                "Where is the Taj Mahal located?",
+                "Where is the Taj Mahal located?",
+                "Tell me where is the taj mahal located?",
+                "Do you know where is the taj mahal located?",
+                "Can you explain where is the taj mahal located?",
+                "I want to know where is the taj mahal located?",
+                "Explain where is the taj mahal located?"
+            ],
+            "responses": [
+                "The Taj Mahal is located in Agra."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "first_president",
+            "patterns": [
+                "Who was the first President of India?",
+                "Who was the first President of India?",
+                "Who was the first President of India?",
+                "Tell me who was the first president of india?",
+                "Do you know who was the first president of india?",
+                "Can you explain who was the first president of india?",
+                "I want to know who was the first president of india?",
+                "Explain who was the first president of india?"
+            ],
+            "responses": [
+                "The first President of India was Dr. Rajendra Prasad."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "moon_mission",
+            "patterns": [
+                "What is the name of India's moon mission?",
+                "What's the name of India's moon mission?",
+                "What is the name of India's moon mission?",
+                "Tell me what is the name of india's moon mission?",
+                "Do you know what is the name of india's moon mission?",
+                "Can you explain what is the name of india's moon mission?",
+                "I want to know what is the name of india's moon mission?",
+                "Explain what is the name of india's moon mission?"
+            ],
+            "responses": [
+                "India's moon mission is called Chandrayaan."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "prime_minister",
+            "patterns": [
+                "Who is the Prime Minister of India?",
+                "Who is the Prime Minister of India?",
+                "Who's the Prime Minister of India?",
+                "Tell me who is the prime minister of india?",
+                "Do you know who is the prime minister of india?",
+                "Can you explain who is the prime minister of india?",
+                "I want to know who is the prime minister of india?",
+                "Explain who is the prime minister of india?"
+            ],
+            "responses": [
+                "The current Prime Minister of India is Narendra Modi."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "first_satellite",
+            "patterns": [
+                "What was India's first satellite?",
+                "What was India's first satellite?",
+                "What was India's first satellite?",
+                "Tell me what was india's first satellite?",
+                "Do you know what was india's first satellite?",
+                "Can you explain what was india's first satellite?",
+                "I want to know what was india's first satellite?",
+                "Explain what was india's first satellite?"
+            ],
+            "responses": [
+                "India's first satellite was Aryabhata."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "language",
+            "patterns": [
+                "What is the official language of India?",
+                "What's the official language of India?",
+                "What is the official language of India?",
+                "Tell me what is the official language of india?",
+                "Do you know what is the official language of india?",
+                "Can you explain what is the official language of india?",
+                "I want to know what is the official language of india?",
+                "Explain what is the official language of india?"
+            ],
+            "responses": [
+                "The official language of India is Hindi."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_sport",
+            "patterns": [
+                "What is the national sport of India?",
+                "What's the national sport of India?",
+                "What is the national sport of India?",
+                "Tell me what is the national sport of india?",
+                "Do you know what is the national sport of india?",
+                "Can you explain what is the national sport of india?",
+                "I want to know what is the national sport of india?",
+                "Explain what is the national sport of india?"
+            ],
+            "responses": [
+                "The national sport of India is Hockey."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "smallest_state",
+            "patterns": [
+                "Which is the smallest state in India?",
+                "Which is the smallest state in India?",
+                "Which is the smallest state in India?",
+                "Tell me which is the smallest state in india?",
+                "Do you know which is the smallest state in india?",
+                "Can you explain which is the smallest state in india?",
+                "I want to know which is the smallest state in india?",
+                "Explain which is the smallest state in india?"
+            ],
+            "responses": [
+                "Goa is the smallest state in India."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "first_pm",
+            "patterns": [
+                "Who was the first Prime Minister of India?",
+                "Who was the first Prime Minister of India?",
+                "Who was the first Prime Minister of India?",
+                "Tell me who was the first prime minister of india?",
+                "Do you know who was the first prime minister of india?",
+                "Can you explain who was the first prime minister of india?",
+                "I want to know who was the first prime minister of india?",
+                "Explain who was the first prime minister of india?"
+            ],
+            "responses": [
+                "The first Prime Minister of India was Jawaharlal Nehru."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "constitution_day",
+            "patterns": [
+                "When is Constitution Day celebrated in India?",
+                "When is Constitution Day celebrated in India?",
+                "When is Constitution Day celebrated in India?",
+                "Tell me when is constitution day celebrated in india?",
+                "Do you know when is constitution day celebrated in india?",
+                "Can you explain when is constitution day celebrated in india?",
+                "I want to know when is constitution day celebrated in india?",
+                "Explain when is constitution day celebrated in india?"
+            ],
+            "responses": [
+                "Constitution Day is celebrated on 26th November."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "it_hub",
+            "patterns": [
+                "Which city is known as the Silicon Valley of India?",
+                "Which city is known as the Silicon Valley of India?",
+                "Which city is known as the Silicon Valley of India?",
+                "Tell me which city is known as the silicon valley of india?",
+                "Do you know which city is known as the silicon valley of india?",
+                "Can you explain which city is known as the silicon valley of india?",
+                "I want to know which city is known as the silicon valley of india?",
+                "Explain which city is known as the silicon valley of india?"
+            ],
+            "responses": [
+                "Bengaluru is known as the Silicon Valley of India."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "india_neighbors",
+            "patterns": [
+                "Which countries share borders with India?",
+                "Which countries share borders with India?",
+                "Which countries share borders with India?",
+                "Tell me which countries share borders with india?",
+                "Do you know which countries share borders with india?",
+                "Can you explain which countries share borders with india?",
+                "I want to know which countries share borders with india?",
+                "Explain which countries share borders with india?"
+            ],
+            "responses": [
+                "India shares borders with Pakistan, China, Nepal, Bhutan, Bangladesh, and Myanmar."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "population",
+            "patterns": [
+                "What is the population of India?",
+                "What's the population of India?",
+                "What is the population of India?",
+                "Tell me what is the population of india?",
+                "Do you know what is the population of india?",
+                "Can you explain what is the population of india?",
+                "I want to know what is the population of india?",
+                "Explain what is the population of india?"
+            ],
+            "responses": [
+                "India has a population of over 1.4 billion people."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "highest_peak",
+            "patterns": [
+                "What is the highest peak in India?",
+                "What's the highest peak in India?",
+                "What is the highest peak in India?",
+                "Tell me what is the highest peak in india?",
+                "Do you know what is the highest peak in india?",
+                "Can you explain what is the highest peak in india?",
+                "I want to know what is the highest peak in india?",
+                "Explain what is the highest peak in india?"
+            ],
+            "responses": [
+                "The highest peak in India is Kangchenjunga."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "national_anthem",
+            "patterns": [
+                "What is the national anthem of India?",
+                "What's the national anthem of India?",
+                "What is the national anthem of India?",
+                "Tell me what is the national anthem of india?",
+                "Do you know what is the national anthem of india?",
+                "Can you explain what is the national anthem of india?",
+                "I want to know what is the national anthem of india?",
+                "Explain what is the national anthem of india?"
+            ],
+            "responses": [
+                "The national anthem of India is 'Jana Gana Mana'."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "largest_state",
+            "patterns": [
+                "Which is the largest state in India by area?",
+                "Which is the largest state in India by area?",
+                "Which is the largest state in India by area?",
+                "Tell me which is the largest state in india by area?",
+                "Do you know which is the largest state in india by area?",
+                "Can you explain which is the largest state in india by area?",
+                "I want to know which is the largest state in india by area?",
+                "Explain which is the largest state in india by area?"
+            ],
+            "responses": [
+                "Rajasthan is the largest state in India by area."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "republic_day",
+            "patterns": [
+                "When is Republic Day celebrated in India?",
+                "When is Republic Day celebrated in India?",
+                "When is Republic Day celebrated in India?",
+                "Tell me when is republic day celebrated in india?",
+                "Do you know when is republic day celebrated in india?",
+                "Can you explain when is republic day celebrated in india?",
+                "I want to know when is republic day celebrated in india?",
+                "Explain when is republic day celebrated in india?"
+            ],
+            "responses": [
+                "Republic Day is celebrated on 26th January."
+            ],
+            "context": [
+                ""
+            ]
+        },
+        {
+            "tag": "space_agency",
+            "patterns": [
+                "What is the name of India\u2019s space agency?",
+                "What's the name of India\u2019s space agency?",
+                "What is the name of India\u2019s space agency?",
+                "Tell me what is the name of india\u2019s space agency?",
+                "Do you know what is the name of india\u2019s space agency?",
+                "Can you explain what is the name of india\u2019s space agency?",
+                "I want to know what is the name of india\u2019s space agency?",
+                "Explain what is the name of india\u2019s space agency?"
+            ],
+            "responses": [
+                "India\u2019s space agency is called ISRO (Indian Space Research Organisation)."
+            ],
+            "context": [
+                ""
+            ]
+        }
+    ]
+}
